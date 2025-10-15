@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.card {
+    position: absolute;
+    width: 380px;
+    height: 456px;
+    top: 88px;
+}
+
+.card1 {
+    left: 131px;
+}
+
+.card2 {
+    left: 531px;
+
+}
+
+.card3 {
+    left: 931px;
+}
+
+
+.info-box {
+    position: absolute;
+    top: 264px;
+    left: 0;
+    width: 380px;
+    height: 192px;
+    padding: 10px 20px;
+}
+
+.name {
+    font-size: 24px;
+    font-weight: 700;
+    width: 222;
+    height: 29;
+    top: 381px;
+    left: 160px;
+    opacity: 1;
+    margin-top: 10px;
+    color: #000000;
+}
+
+.color {
+    position: absolute;
+    color: #000000;
+    width: 89;
+    height: 32;
+    top: 57px;
+    left: 22px;
+    opacity: 1;
+    font-weight: 400;
+    font-size: 12px;
+
+
+
+}
+
+.age {
+    position: absolute;
+    font-size: 14px;
+    width: 52;
+    height: 20;
+    top: 56px;
+    left: 170px;
+    opacity: 1;
+    font-weight: 700;
+    font-size: 16px;
+
+
+}
+
+.age-text {
+    position: absolute;
+    width: 89;
+    height: 19;
+    top: 75px;
+    left: 170px;
+    opacity: 1;
+    font-weight: 400;
+    font-size: 12px;
+    color: #000000;
+
+
+
+
+}
+
+.legs {
+    position: absolute;
+    width: 12;
+    height: 20;
+    top: 56px;
+    left: 295px;
+    opacity: 1;
+    font-weight: 700;
+    font-size: 16px;
+    color: #000000;
+
+
+}
+
+.legs-text {
+    position: absolute;
+    width: 89;
+    height: 19;
+    top: 75px;
+    left: 293px;
+    opacity: 1;
+    font-weight: 400;
+    font-size: 12px;
+    color: #000000;
+
+
+
+
+}
+
+.price {
+    position: absolute;
+    width: 136;
+    height: 29;
+    top: 130px;
+    left: 29px;
+    opacity: 1;
+    font-weight: 700;
+    font-size: 24px;
+
+}
+
+.btn {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    top: 190px;
+    width: 380px;
+    height: 65px;
+    background-color: #6EBBD3;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 0 0 10px 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+}
+
+.btn.blue:hover {
+    background: #28a7f3;
+}
+
+.btn.black {
+    background: #000000;
+}
+
+.btn.black:hover {
+    background: #222;
+}
